@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Danylo Pshenychnyi | Vertical ads</title>
+<style>
+:root{--ink:#1b1a17;--paper:#fffdf8;--orange:#f0561d;--mute:#6a655c;--line:#ddd6c9}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+.page{max-width:1000px;margin:0 auto;padding:44px 40px 36px}
+a{color:inherit;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:3px}
+h1{font:800 46px/1.06 "Segoe UI Black","Segoe UI",sans-serif;letter-spacing:-.02em}
+.lead{margin-top:14px;font-size:18px;max-width:62ch}
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px}
+.ads img,.ads video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:#1b1a17}
+h2{font-size:20px;line-height:1.25;margin:14px 0 4px}
+.meta{color:var(--mute);font-size:14px}
+.ads p{margin-top:6px}
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){.page{padding:28px 20px}h1{font-size:36px}.ads{grid-template-columns:1fr}.ads article{max-width:360px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Vertical ads for a beauty salon</h1>
+  <p class="lead">I’m Danylo Pshenychnyi. I made these for Bober Beauty, my own salon in Kraków: I set the idea and direction, and worked on production and editing with my team. On-screen text is in Polish.</p>
+  <section class="ads">
+    <article>
+      <video src="try-on.mp4" poster="img/try-on.jpg" controls playsinline preload="none" aria-label="Try It On, a 14-second ad"></video>
+      <h2>Try It On</h2>
+      <div class="meta">14 sec, ran as a paid Meta ad in 2026</div>
+      <p>A bare hand gets a new manicure in one tap. Then a before and after, and a button to book. Screen recording of our try-on tool plus one AI shot. No sound in this copy.</p>
+    </article>
+    <article>
+      <a href="https://youtu.be/WYow3RJIdpE"><img src="img/second.jpg" alt="Frame from the AI video Beata: One Second"></a>
+      <h2><a href="https://youtu.be/WYow3RJIdpE">Beata: One Second</a></h2>
+      <div class="meta">30 sec, AI video</div>
+      <p>One falling drop of nail polish, told as a suspense scene.</p>
+    </article>
+    <article>
+      <a href="https://youtu.be/74f4eJ_fVgA"><img src="img/dam.jpg" alt="Frame from the AI video Beata: The Dam"></a>
+      <h2><a href="https://youtu.be/74f4eJ_fVgA">Beata: The Dam</a></h2>
+      <div class="meta">20 sec, AI video</div>
+      <p>The same character in a new story. Start frames first, then motion and sound.</p>
+    </article>
+  </section>
+  <footer>
+    <span><a href="index.html">Comedy sketches</a> · <a href="cv.pdf">CV</a></span>
+    <a href="mailto:danyoffers24@gmail.com">danyoffers24@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
